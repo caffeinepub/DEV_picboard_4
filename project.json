@@ -1,0 +1,19 @@
+{
+  "overview": "A picture board app where users log in with Internet Identity, upload images, browse a shared gallery, and delete their own pictures.",
+  "features": [
+    "Internet Identity login and logout",
+    "Image upload with progress feedback",
+    "Grid gallery of all shared pictures",
+    "Full-size picture detail view",
+    "Delete your own uploaded pictures"
+  ],
+  "category": "productivity",
+  "tags": [
+    "picture-board",
+    "gallery",
+    "image-upload",
+    "internet-identity",
+    "photo-sharing"
+  ],
+  "last_updated": "2026-05-18T12:07:51.931Z"
+}
